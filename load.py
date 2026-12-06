@@ -226,7 +226,7 @@ class Plugin:
                 tk.Button(self.tabbar, text=s.title, padx=6, pady=0,
                           relief="sunken" if s.market_id == self.sel else "raised",
                           command=lambda m=s.market_id: self.select(m)).pack(side="left", padx=(0, 3))
-            tk.Button(self.tabbar, text="needed only" if self.only_needed else "show all",
+            tk.Button(self.tabbar, text="show all" if self.only_needed else "needed only",
                       padx=6, pady=0, command=self.toggle).pack(side="right")
             self.skin(self.tabbar)
         loc = e.loc
