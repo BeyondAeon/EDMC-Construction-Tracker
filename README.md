@@ -19,8 +19,11 @@ The window follows EDMC's theme (default, dark, transparent).
 
 ## Install
 1. Download the latest zip from [Releases](../../releases/latest).
-2. Unzip the `ConTracker` folder into `%LOCALAPPDATA%\EDMarketConnector\plugins\`.
-3. Restart EDMC.
+2. Unzip it straight into `%LOCALAPPDATA%\EDMarketConnector\plugins\` ("Extract here").
+   The zip already contains the `ConTracker` folder, so do **not** unzip into a new folder.
+3. Check that `plugins\ConTracker\load.py` exists. If the path has an extra folder in the
+   middle, EDMC reports "Broken Plugins": move `ConTracker` up one level.
+4. Restart EDMC.
 
 Settings are under *File > Settings > Plugins > Construction Tracker* (auto pop-out, cargo per load).
 
